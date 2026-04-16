@@ -1,0 +1,17 @@
+# Compiled output
+out/
+
+# JDBC driver (user must download their own)
+lib/*.jar
+
+# MySQL temp files
+/tmp/mysqldata/
+/tmp/mysqllogs/
+
+# macOS
+.DS_Store
+
+# IDE files
+*.iml
+.idea/
+.vscode/
